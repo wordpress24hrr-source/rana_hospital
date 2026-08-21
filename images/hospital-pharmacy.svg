@@ -1,0 +1,45 @@
+<svg width="400" height="300" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="400" height="300" fill="#FFFACD"/>
+  
+  <!-- Pharmacy counter -->
+  <rect x="40" y="150" width="320" height="70" fill="#8B7355"/>
+  <rect x="40" y="140" width="320" height="15" fill="#D2B48C"/>
+  
+  <!-- Shelves on wall -->
+  <rect x="20" y="50" width="360" height="70" fill="none" stroke="#696969" stroke-width="2"/>
+  <line x1="20" y1="70" x2="380" y2="70" stroke="#696969" stroke-width="2"/>
+  <line x1="20" y1="90" x2="380" y2="90" stroke="#696969" stroke-width="2"/>
+  
+  <!-- Medicine bottles on shelves -->
+  <rect x="40" y="60" width="12" height="25" fill="#FF6347"/>
+  <rect x="60" y="55" width="12" height="30" fill="#FFD700"/>
+  <rect x="80" y="62" width="12" height="23" fill="#87CEEB"/>
+  <rect x="100" y="58" width="12" height="27" fill="#90EE90"/>
+  <rect x="120" y="61" width="12" height="24" fill="#DDA0DD"/>
+  
+  <rect x="50" y="77" width="12" height="20" fill="#FF4500"/>
+  <rect x="70" y="80" width="12" height="17" fill="#20B2AA"/>
+  <rect x="90" y="75" width="12" height="22" fill="#FFB6C1"/>
+  <rect x="110" y="78" width="12" height="19" fill="#F0E68C"/>
+  
+  <!-- Medicine boxes -->
+  <rect x="280" y="65" width="20" height="30" fill="#F5F5DC" stroke="#696969" stroke-width="1"/>
+  <rect x="310" y="60" width="20" height="35" fill="#F5F5DC" stroke="#696969" stroke-width="1"/>
+  <rect x="340" y="68" width="20" height="27" fill="#F5F5DC" stroke="#696969" stroke-width="1"/>
+  
+  <!-- Register/Till on counter -->
+  <rect x="60" y="155" width="50" height="40" fill="#A9A9A9" stroke="#696969" stroke-width="1"/>
+  <rect x="65" y="160" width="40" height="10" fill="#FFD700"/>
+  <circle cx="90" cy="175" r="3" fill="#333333"/>
+  
+  <!-- Prescription holder -->
+  <rect x="160" y="155" width="40" height="60" fill="#DEB887" stroke="#8B4513" stroke-width="1"/>
+  <text x="180" y="190" font-size="10" fill="#333333" text-anchor="middle">RX</text>
+  
+  <!-- Pharmacist counter area -->
+  <circle cx="250" cy="180" r="8" fill="#FF6347" opacity="0.5"/>
+  
+  <!-- Title -->
+  <text x="200" y="285" font-size="14" fill="#333333" text-anchor="middle" font-weight="bold">Hospital Pharmacy</text>
+</svg>
