@@ -6,35 +6,35 @@
     --primary-dark: #04523a;
     --primary-light: #e8f5f0;
     --primary-glow: rgba(8, 127, 91, 0.25);
-    
+
     --secondary-color: #f59e0b;
     --secondary-hover: #d97706;
-    
+
     --accent-teal: #0d9488;
     --accent-blue: #0284c7;
-    
+
     --dark-color: #0c231c;
     --dark-surface: #14352b;
     --light-color: #f4faf7;
     --light-surface: #ffffff;
-    
+
     --text-color: #1f332d;
     --text-muted: #567067;
     --text-light: #94a8a0;
-    
+
     --border-color: #d2e6dd;
     --border-light: #e9f3ee;
-    
+
     --shadow-sm: 0 4px 12px rgba(8, 127, 91, 0.05);
     --shadow-md: 0 10px 28px rgba(8, 127, 91, 0.08);
     --shadow-lg: 0 20px 45px rgba(8, 127, 91, 0.14);
     --shadow-glow: 0 0 25px rgba(8, 127, 91, 0.2);
-    
+
     --radius-sm: 8px;
     --radius-md: 14px;
     --radius-lg: 20px;
     --radius-full: 9999px;
-    
+
     --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
@@ -66,7 +66,12 @@ body {
 }
 
 /* ==================== TYPOGRAPHY ==================== */
-h1, h2, h3, h4, h5, h6 {
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
     font-family: 'Plus Jakarta Sans', sans-serif;
     color: var(--dark-color);
     line-height: 1.25;
@@ -240,10 +245,12 @@ p {
         transform: scale(0.95);
         box-shadow: 0 0 0 0 rgba(239, 68, 68, 0.7);
     }
+
     70% {
         transform: scale(1);
         box-shadow: 0 0 0 8px rgba(239, 68, 68, 0);
     }
+
     100% {
         transform: scale(0.95);
         box-shadow: 0 0 0 0 rgba(239, 68, 68, 0);
@@ -512,8 +519,15 @@ p {
 }
 
 @keyframes floatCard {
-    0%, 100% { transform: translateY(0); }
-    50% { transform: translateY(-8px); }
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-8px);
+    }
 }
 
 .hero-card-float i {
@@ -550,7 +564,7 @@ p {
     right: 0;
     bottom: 0;
     background: radial-gradient(circle at 80% 20%, rgba(245, 158, 11, 0.15) 0%, transparent 40%),
-                radial-gradient(circle at 20% 80%, rgba(255, 255, 255, 0.1) 0%, transparent 40%);
+        radial-gradient(circle at 20% 80%, rgba(255, 255, 255, 0.1) 0%, transparent 40%);
     pointer-events: none;
 }
 
@@ -952,13 +966,19 @@ section {
     margin-bottom: 0.3rem;
 }
 
-.qualifications, .experience, .specialties, .opd-timing {
+.qualifications,
+.experience,
+.specialties,
+.opd-timing {
     margin-bottom: 1.2rem;
     padding-bottom: 1.2rem;
     border-bottom: 1px solid var(--border-light);
 }
 
-.qualifications h4, .experience h4, .specialties h4, .opd-timing h4 {
+.qualifications h4,
+.experience h4,
+.specialties h4,
+.opd-timing h4 {
     color: var(--primary-color);
     font-size: 1rem;
     text-transform: uppercase;
@@ -966,20 +986,23 @@ section {
     margin-bottom: 0.6rem;
 }
 
-.qualifications ul, .specialties ul {
+.qualifications ul,
+.specialties ul {
     list-style: none;
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
     gap: 0.5rem;
 }
 
-.qualifications li, .specialties li {
+.qualifications li,
+.specialties li {
     position: relative;
     padding-left: 1.4rem;
     font-size: 0.95rem;
 }
 
-.qualifications li::before, .specialties li::before {
+.qualifications li::before,
+.specialties li::before {
     content: '•';
     color: var(--primary-color);
     font-weight: bold;
@@ -1090,7 +1113,8 @@ section {
 }
 
 /* ==================== GALLERY SECTION ==================== */
-.gallery, .facilities-gallery {
+.gallery,
+.facilities-gallery {
     background-color: #ffffff;
 }
 
@@ -1179,17 +1203,20 @@ section {
 }
 
 /* ==================== FORMS & APPOINTMENTS / CONTACT ==================== */
-.appointment-section, .contact-section {
+.appointment-section,
+.contact-section {
     background-color: var(--light-color);
 }
 
-.appointment-form-wrapper, .contact-wrapper {
+.appointment-form-wrapper,
+.contact-wrapper {
     display: grid;
     grid-template-columns: 1.2fr 0.8fr;
     gap: 3.5rem;
 }
 
-.form-container, .contact-form-container {
+.form-container,
+.contact-form-container {
     background: #ffffff;
     padding: 3rem;
     border-radius: var(--radius-lg);
@@ -1197,7 +1224,8 @@ section {
     border: 1px solid var(--border-color);
 }
 
-.form-container h2, .contact-form-container h2 {
+.form-container h2,
+.contact-form-container h2 {
     margin-bottom: 2rem;
     padding-bottom: 1rem;
     border-bottom: 2px solid var(--border-light);
@@ -1263,7 +1291,8 @@ section {
     cursor: pointer;
 }
 
-.appointment-info, .contact-info {
+.appointment-info,
+.contact-info {
     display: flex;
     flex-direction: column;
     gap: 1.5rem;
@@ -1529,7 +1558,8 @@ section {
     gap: 0.8rem;
 }
 
-.social-links a, .social-btn {
+.social-links a,
+.social-btn {
     width: 40px;
     height: 40px;
     background: rgba(255, 255, 255, 0.08);
@@ -1542,7 +1572,8 @@ section {
     transition: var(--transition);
 }
 
-.social-links a:hover, .social-btn:hover {
+.social-links a:hover,
+.social-btn:hover {
     background: var(--primary-color);
     color: #ffffff;
     transform: translateY(-3px);
@@ -1558,37 +1589,51 @@ section {
 
 /* ==================== RESPONSIVE DESIGN ==================== */
 @media (max-width: 1024px) {
-    h1 { font-size: 2.4rem; }
-    h2 { font-size: 1.9rem; }
-    
+    h1 {
+        font-size: 2.4rem;
+    }
+
+    h2 {
+        font-size: 1.9rem;
+    }
+
     .hero-grid {
         grid-template-columns: 1fr;
         gap: 2.5rem;
     }
-    
-    .appointment-form-wrapper, .contact-wrapper,
-    .about-content, .service-detail-item, .doctor-detail-card,
+
+    .appointment-form-wrapper,
+    .contact-wrapper,
+    .about-content,
+    .service-detail-item,
+    .doctor-detail-card,
     .footer-content {
         grid-template-columns: 1fr;
         gap: 2.5rem;
     }
-    
+
     .service-detail-item.alternate .service-icon-box {
         order: 0;
     }
-    
+
     .doctor-detail-image img {
         height: 300px;
     }
 }
 
 @media (max-width: 768px) {
-    .top-header { display: none; }
-    
-    .hamburger { display: flex; }
-    
-    .nav-appointment { display: none; }
-    
+    .top-header {
+        display: none;
+    }
+
+    .hamburger {
+        display: flex;
+    }
+
+    .nav-appointment {
+        display: none;
+    }
+
     .nav-menu {
         position: fixed;
         top: 82px;
@@ -1603,32 +1648,46 @@ section {
         transition: var(--transition);
         box-shadow: var(--shadow-lg);
     }
-    
+
     .nav-menu.active {
         left: 0;
     }
-    
+
     .nav-menu a {
         font-size: 1.15rem;
     }
-    
-    .page-header h1 { font-size: 2.1rem; }
-    .hero-content h1 { font-size: 2.3rem; }
-    
-    .form-container, .contact-form-container, .service-detail-item, .doctor-detail-card {
+
+    .page-header h1 {
+        font-size: 2.1rem;
+    }
+
+    .hero-content h1 {
+        font-size: 2.3rem;
+    }
+
+    .form-container,
+    .contact-form-container,
+    .service-detail-item,
+    .doctor-detail-card {
         padding: 1.8rem;
     }
 }
 
 @media (max-width: 480px) {
-    .container { padding: 0 16px; }
-    section { padding: 50px 0; }
-    
+    .container {
+        padding: 0 16px;
+    }
+
+    section {
+        padding: 50px 0;
+    }
+
     .btn {
         width: 100%;
     }
-    
-    .hero-buttons, .cta-buttons {
+
+    .hero-buttons,
+    .cta-buttons {
         flex-direction: column;
     }
 }
@@ -1679,7 +1738,7 @@ section {
 }
 
 .trigger-icon-wrap i {
-    filter: drop-shadow(0 2px 4px rgba(0,0,0,0.3));
+    filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.3));
 }
 
 .online-pulse {
@@ -1734,8 +1793,15 @@ section {
 }
 
 @keyframes bounceBadge {
-    0%, 100% { transform: translateY(0); }
-    50% { transform: translateY(-4px); }
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-4px);
+    }
 }
 
 /* Chatbot Modal Window */
@@ -1749,7 +1815,7 @@ section {
     max-height: calc(100vh - 120px);
     background: #ffffff;
     border-radius: 24px;
-    box-shadow: 0 20px 60px rgba(4, 62, 45, 0.28), 0 0 1px rgba(0,0,0,0.1);
+    box-shadow: 0 20px 60px rgba(4, 62, 45, 0.28), 0 0 1px rgba(0, 0, 0, 0.1);
     display: flex;
     flex-direction: column;
     overflow: hidden;
@@ -1885,8 +1951,15 @@ section {
 }
 
 @keyframes fadeInAlert {
-    from { opacity: 0; transform: translateY(-8px); }
-    to { opacity: 1; transform: translateY(0); }
+    from {
+        opacity: 0;
+        transform: translateY(-8px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
 }
 
 /* Messages Body */
@@ -1922,8 +1995,15 @@ section {
 }
 
 @keyframes messageSlideIn {
-    from { opacity: 0; transform: translateY(10px); }
-    to { opacity: 1; transform: translateY(0); }
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
 }
 
 .chat-message.bot-message {
@@ -2057,7 +2137,7 @@ section {
     align-items: center;
     gap: 6px;
     transition: var(--transition);
-    box-shadow: 0 2px 6px rgba(0,0,0,0.03);
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.03);
 }
 
 .quick-chip:hover {
@@ -2104,12 +2184,27 @@ section {
     animation: typingBounce 1.4s infinite ease-in-out both;
 }
 
-.typing-dots span:nth-child(1) { animation-delay: -0.32s; }
-.typing-dots span:nth-child(2) { animation-delay: -0.16s; }
+.typing-dots span:nth-child(1) {
+    animation-delay: -0.32s;
+}
+
+.typing-dots span:nth-child(2) {
+    animation-delay: -0.16s;
+}
 
 @keyframes typingBounce {
-    0%, 80%, 100% { transform: scale(0.6); opacity: 0.4; }
-    40% { transform: scale(1); opacity: 1; }
+
+    0%,
+    80%,
+    100% {
+        transform: scale(0.6);
+        opacity: 0.4;
+    }
+
+    40% {
+        transform: scale(1);
+        opacity: 1;
+    }
 }
 
 /* Footer Input Area */
@@ -2150,7 +2245,8 @@ section {
     color: var(--text-light);
 }
 
-.mic-btn, .send-btn {
+.mic-btn,
+.send-btn {
     width: 36px;
     height: 36px;
     border-radius: 50%;
@@ -2211,16 +2307,16 @@ section {
         bottom: 15px;
         right: 15px;
     }
-    
+
     .chatbot-trigger {
         padding: 10px;
         border-radius: 50%;
     }
-    
+
     .trigger-text {
         display: none;
     }
-    
+
     .chatbot-modal {
         right: 10px;
         bottom: 75px;
@@ -2229,4 +2325,3 @@ section {
         max-height: 580px;
     }
 }
-
